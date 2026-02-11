@@ -1,0 +1,12 @@
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\obj\Debug\net9.0\HRManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\obj\Debug\net9.0\HRManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\obj\Debug\net9.0\HRManagement.Domain.AssemblyInfo.cs
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\obj\Debug\net9.0\HRManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\obj\Debug\net9.0\HRManagement.Domain.sourcelink.json
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\bin\Debug\net9.0\HRManagement.Domain.deps.json
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\bin\Debug\net9.0\HRManagement.Domain.dll
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\bin\Debug\net9.0\HRManagement.Domain.pdb
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\obj\Debug\net9.0\HRManagement.Domain.dll
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\obj\Debug\net9.0\refint\HRManagement.Domain.dll
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\obj\Debug\net9.0\HRManagement.Domain.pdb
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Domain\obj\Debug\net9.0\ref\HRManagement.Domain.dll

@@ -1,0 +1,709 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.api\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|solutionrelative:hrmanagement.api\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\dtos\\updatedepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\dtos\\updatedepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\dtos\\createdepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\dtos\\createdepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|solutionrelative:hrmanagement.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.api\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|solutionrelative:hrmanagement.api\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\salaries\\commands\\generatesalarycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\salaries\\commands\\generatesalarycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\salaries\\commands\\generatesalarycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\salaries\\commands\\generatesalarycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\salaries\\queries\\getemployeesalariesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\salaries\\queries\\getemployeesalariesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\salaries\\queries\\getemployeesalariesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\salaries\\queries\\getemployeesalariesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\leaves\\commands\\approveleavecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\leaves\\commands\\approveleavecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\leaves\\commands\\approveleavecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\leaves\\commands\\approveleavecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\leaves\\commands\\createleavecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\leaves\\commands\\createleavecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\leaves\\commands\\createleavecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\leaves\\commands\\createleavecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\leaves\\queries\\getemployeeleavesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\leaves\\queries\\getemployeeleavesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\leaves\\queries\\getemployeeleavesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\leaves\\queries\\getemployeeleavesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\leaves\\queries\\getpendingleavesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\leaves\\queries\\getpendingleavesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\leaves\\queries\\getpendingleavesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\leaves\\queries\\getpendingleavesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\dtos\\createsalarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\dtos\\createsalarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\dtos\\approveleavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\dtos\\approveleavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\dtos\\createleavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\dtos\\createleavedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.api\\controllers\\salariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|solutionrelative:hrmanagement.api\\controllers\\salariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.api\\controllers\\leavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|solutionrelative:hrmanagement.api\\controllers\\leavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|solutionrelative:hrmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|solutionrelative:hrmanagement.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|solutionrelative:hrmanagement.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.domain\\enums\\leavetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|solutionrelative:hrmanagement.domain\\enums\\leavetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.domain\\enums\\leavestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|solutionrelative:hrmanagement.domain\\enums\\leavestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.domain\\enums\\contracttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|solutionrelative:hrmanagement.domain\\enums\\contracttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.domain\\enums\\attendancestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|solutionrelative:hrmanagement.domain\\enums\\attendancestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F848E590-B839-4D75-9A9C-581825F911B2}|HRManagement.API\\HRManagement.API.csproj|solutionrelative:hrmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0852F40-43CB-43B0-A9C4-C539CD816BD8}|HRManagement.Persistence\\HRManagement.Persistence.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.persistence\\persistenceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0852F40-43CB-43B0-A9C4-C539CD816BD8}|HRManagement.Persistence\\HRManagement.Persistence.csproj|solutionrelative:hrmanagement.persistence\\persistenceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0852F40-43CB-43B0-A9C4-C539CD816BD8}|HRManagement.Persistence\\HRManagement.Persistence.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.persistence\\context\\hrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0852F40-43CB-43B0-A9C4-C539CD816BD8}|HRManagement.Persistence\\HRManagement.Persistence.csproj|solutionrelative:hrmanagement.persistence\\context\\hrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\contracts\\persistence\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\contracts\\persistence\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\applicationserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\applicationserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\employees\\commands\\deleteemployeecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\employees\\commands\\deleteemployeecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\features\\employees\\commands\\updateemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\features\\employees\\commands\\updateemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\dtos\\salarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\dtos\\salarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\contracts\\persistence\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\contracts\\persistence\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\contracts\\persistence\\isalaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\contracts\\persistence\\isalaryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\contracts\\persistence\\ileaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\contracts\\persistence\\ileaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.application\\contracts\\persistence\\iattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE26C682-EE22-4DB0-B34A-DBAB114FA779}|HRManagement.Application\\HRManagement.Application.csproj|solutionrelative:hrmanagement.application\\contracts\\persistence\\iattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|c:\\users\\tabarak\\source\\repos\\hrmanagementerp\\hrmanagement.domain\\entities\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902DAD0F-D78F-4F91-9992-56A495F3A78F}|HRManagement.Domain\\HRManagement.Domain.csproj|solutionrelative:hrmanagement.domain\\entities\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 187,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateDepartmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\UpdateDepartmentDto.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\DTOs\\UpdateDepartmentDto.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\UpdateDepartmentDto.cs",
+              "RelativeToolTip": "HRManagement.Application\\DTOs\\UpdateDepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:20:32.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateDepartmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\CreateDepartmentDto.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\DTOs\\CreateDepartmentDto.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\CreateDepartmentDto.cs",
+              "RelativeToolTip": "HRManagement.Application\\DTOs\\CreateDepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:58:37.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenerateSalaryCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Salaries\\Commands\\GenerateSalaryCommandHandler.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Salaries\\Commands\\GenerateSalaryCommandHandler.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Salaries\\Commands\\GenerateSalaryCommandHandler.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Salaries\\Commands\\GenerateSalaryCommandHandler.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:46:59.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GenerateSalaryCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Salaries\\Commands\\GenerateSalaryCommand.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Salaries\\Commands\\GenerateSalaryCommand.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Salaries\\Commands\\GenerateSalaryCommand.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Salaries\\Commands\\GenerateSalaryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:46:33.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetEmployeeSalariesQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Salaries\\Queries\\GetEmployeeSalariesQueryHandler.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Salaries\\Queries\\GetEmployeeSalariesQueryHandler.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Salaries\\Queries\\GetEmployeeSalariesQueryHandler.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Salaries\\Queries\\GetEmployeeSalariesQueryHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:46:02.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetEmployeeSalariesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Salaries\\Queries\\GetEmployeeSalariesQuery.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Salaries\\Queries\\GetEmployeeSalariesQuery.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Salaries\\Queries\\GetEmployeeSalariesQuery.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Salaries\\Queries\\GetEmployeeSalariesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:45:42.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApproveLeaveCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Commands\\ApproveLeaveCommandHandler.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Leaves\\Commands\\ApproveLeaveCommandHandler.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Commands\\ApproveLeaveCommandHandler.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Leaves\\Commands\\ApproveLeaveCommandHandler.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:44:21.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApproveLeaveCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Commands\\ApproveLeaveCommand.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Leaves\\Commands\\ApproveLeaveCommand.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Commands\\ApproveLeaveCommand.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Leaves\\Commands\\ApproveLeaveCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:43:59.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateLeaveCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Commands\\CreateLeaveCommandHandler.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Leaves\\Commands\\CreateLeaveCommandHandler.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Commands\\CreateLeaveCommandHandler.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Leaves\\Commands\\CreateLeaveCommandHandler.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwDAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:43:26.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateLeaveCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Commands\\CreateLeaveCommand.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Leaves\\Commands\\CreateLeaveCommand.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Commands\\CreateLeaveCommand.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Leaves\\Commands\\CreateLeaveCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:42:27.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetEmployeeLeavesQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Queries\\GetEmployeeLeavesQueryHandler.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Leaves\\Queries\\GetEmployeeLeavesQueryHandler.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Queries\\GetEmployeeLeavesQueryHandler.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Leaves\\Queries\\GetEmployeeLeavesQueryHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:41:59.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetEmployeeLeavesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Queries\\GetEmployeeLeavesQuery.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Leaves\\Queries\\GetEmployeeLeavesQuery.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Queries\\GetEmployeeLeavesQuery.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Leaves\\Queries\\GetEmployeeLeavesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:41:38.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetPendingLeavesQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Queries\\GetPendingLeavesQueryHandler.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Leaves\\Queries\\GetPendingLeavesQueryHandler.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Queries\\GetPendingLeavesQueryHandler.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Leaves\\Queries\\GetPendingLeavesQueryHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:41:09.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetPendingLeavesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Queries\\GetPendingLeavesQuery.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Leaves\\Queries\\GetPendingLeavesQuery.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Leaves\\Queries\\GetPendingLeavesQuery.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Leaves\\Queries\\GetPendingLeavesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:40:31.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateSalaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\CreateSalaryDto.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\DTOs\\CreateSalaryDto.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\CreateSalaryDto.cs",
+              "RelativeToolTip": "HRManagement.Application\\DTOs\\CreateSalaryDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:38:22.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApproveLeaveDto.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\ApproveLeaveDto.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\DTOs\\ApproveLeaveDto.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\ApproveLeaveDto.cs",
+              "RelativeToolTip": "HRManagement.Application\\DTOs\\ApproveLeaveDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:37:57.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateLeaveDto.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\CreateLeaveDto.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\DTOs\\CreateLeaveDto.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\CreateLeaveDto.cs",
+              "RelativeToolTip": "HRManagement.Application\\DTOs\\CreateLeaveDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T08:37:23.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SalariesController.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\SalariesController.cs",
+              "RelativeDocumentMoniker": "HRManagement.API\\Controllers\\SalariesController.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\SalariesController.cs",
+              "RelativeToolTip": "HRManagement.API\\Controllers\\SalariesController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T04:57:30.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LeavesController.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\LeavesController.cs",
+              "RelativeDocumentMoniker": "HRManagement.API\\Controllers\\LeavesController.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\LeavesController.cs",
+              "RelativeToolTip": "HRManagement.API\\Controllers\\LeavesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T04:54:36.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "HRManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "HRManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAiwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T04:44:21.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "HRManagement.API\\Controllers\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "HRManagement.API\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAiwEoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T04:41:33.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "HRManagement.API\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "HRManagement.API\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAowIAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T04:40:10.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "HRManagement.Domain\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Entities\\Employee.cs",
+              "RelativeToolTip": "HRManagement.Domain\\Entities\\Employee.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T04:33:31.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "HRManagement.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "HRManagement.API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAswEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T04:17:36.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LeaveType.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Enums\\LeaveType.cs",
+              "RelativeDocumentMoniker": "HRManagement.Domain\\Enums\\LeaveType.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Enums\\LeaveType.cs",
+              "RelativeToolTip": "HRManagement.Domain\\Enums\\LeaveType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T02:10:26.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LeaveStatus.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Enums\\LeaveStatus.cs",
+              "RelativeDocumentMoniker": "HRManagement.Domain\\Enums\\LeaveStatus.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Enums\\LeaveStatus.cs",
+              "RelativeToolTip": "HRManagement.Domain\\Enums\\LeaveStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T02:10:18.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ContractType.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Enums\\ContractType.cs",
+              "RelativeDocumentMoniker": "HRManagement.Domain\\Enums\\ContractType.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Enums\\ContractType.cs",
+              "RelativeToolTip": "HRManagement.Domain\\Enums\\ContractType.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T02:03:39.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AttendanceStatus.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Enums\\AttendanceStatus.cs",
+              "RelativeDocumentMoniker": "HRManagement.Domain\\Enums\\AttendanceStatus.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Enums\\AttendanceStatus.cs",
+              "RelativeToolTip": "HRManagement.Domain\\Enums\\AttendanceStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T02:00:42.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "HRManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\appsettings.json",
+              "RelativeToolTip": "HRManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-17T01:52:19.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HRDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Persistence\\Context\\HRDbContext.cs",
+              "RelativeDocumentMoniker": "HRManagement.Persistence\\Context\\HRDbContext.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Persistence\\Context\\HRDbContext.cs",
+              "RelativeToolTip": "HRManagement.Persistence\\Context\\HRDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA/wC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T01:33:21.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "HRManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.API\\Program.cs",
+              "RelativeToolTip": "HRManagement.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T01:27:00.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PersistenceServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Persistence\\PersistenceServiceRegistration.cs",
+              "RelativeDocumentMoniker": "HRManagement.Persistence\\PersistenceServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Persistence\\PersistenceServiceRegistration.cs",
+              "RelativeToolTip": "HRManagement.Persistence\\PersistenceServiceRegistration.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T01:24:52.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ApplicationServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\ApplicationServiceRegistration.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\ApplicationServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\ApplicationServiceRegistration.cs",
+              "RelativeToolTip": "HRManagement.Application\\ApplicationServiceRegistration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAApwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T01:19:15.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DeleteEmployeeCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Employees\\Commands\\DeleteEmployeeCommandHandler.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Employees\\Commands\\DeleteEmployeeCommandHandler.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Employees\\Commands\\DeleteEmployeeCommandHandler.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Employees\\Commands\\DeleteEmployeeCommandHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T01:15:06.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UpdateEmployeeCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Employees\\Commands\\UpdateEmployeeCommand.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Features\\Employees\\Commands\\UpdateEmployeeCommand.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Features\\Employees\\Commands\\UpdateEmployeeCommand.cs",
+              "RelativeToolTip": "HRManagement.Application\\Features\\Employees\\Commands\\UpdateEmployeeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T01:13:49.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SalaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\SalaryDto.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\DTOs\\SalaryDto.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\SalaryDto.cs",
+              "RelativeToolTip": "HRManagement.Application\\DTOs\\SalaryDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T01:02:58.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\DTOs\\EmployeeDto.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\DTOs\\EmployeeDto.cs",
+              "RelativeToolTip": "HRManagement.Application\\DTOs\\EmployeeDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T00:59:24.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Contracts\\Persistence\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\IUnitOfWork.cs",
+              "RelativeToolTip": "HRManagement.Application\\Contracts\\Persistence\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T00:58:41.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ISalaryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\ISalaryRepository.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Contracts\\Persistence\\ISalaryRepository.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\ISalaryRepository.cs",
+              "RelativeToolTip": "HRManagement.Application\\Contracts\\Persistence\\ISalaryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T00:58:10.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ILeaveRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\ILeaveRepository.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Contracts\\Persistence\\ILeaveRepository.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\ILeaveRepository.cs",
+              "RelativeToolTip": "HRManagement.Application\\Contracts\\Persistence\\ILeaveRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T00:57:32.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IAttendanceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\IAttendanceRepository.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Contracts\\Persistence\\IAttendanceRepository.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\IAttendanceRepository.cs",
+              "RelativeToolTip": "HRManagement.Application\\Contracts\\Persistence\\IAttendanceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T00:56:28.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "HRManagement.Application\\Contracts\\Persistence\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Application\\Contracts\\Persistence\\IEmployeeRepository.cs",
+              "RelativeToolTip": "HRManagement.Application\\Contracts\\Persistence\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:21:38.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Entities\\Contract.cs",
+              "RelativeDocumentMoniker": "HRManagement.Domain\\Entities\\Contract.cs",
+              "ToolTip": "C:\\Users\\tabarak\\source\\repos\\HRManagementERP\\HRManagement.Domain\\Entities\\Contract.cs",
+              "RelativeToolTip": "HRManagement.Domain\\Entities\\Contract.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T13:54:18.32Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

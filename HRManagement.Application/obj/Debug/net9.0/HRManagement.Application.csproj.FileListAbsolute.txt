@@ -1,0 +1,16 @@
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\HRManagement.Application.csproj.AssemblyReference.cache
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\HRManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\HRManagement.Application.AssemblyInfoInputs.cache
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\HRManagement.Application.AssemblyInfo.cs
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\HRManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\HRManagement.Application.sourcelink.json
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\bin\Debug\net9.0\HRManagement.Application.deps.json
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\bin\Debug\net9.0\HRManagement.Application.dll
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\bin\Debug\net9.0\HRManagement.Application.pdb
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\bin\Debug\net9.0\HRManagement.Domain.dll
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\bin\Debug\net9.0\HRManagement.Domain.pdb
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\HRManage.380E2EFB.Up2Date
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\HRManagement.Application.dll
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\refint\HRManagement.Application.dll
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\HRManagement.Application.pdb
+C:\Users\tabarak\source\repos\HRManagementERP\HRManagement.Application\obj\Debug\net9.0\ref\HRManagement.Application.dll
